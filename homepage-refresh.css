@@ -83,3 +83,28 @@
   .hero-actions,.hero-trust,.home-services{display:flex!important}
   .home-services{display:grid!important}
 }
+
+/* Keep the quote and booking routes together above the services. */
+.hero.home-simple{padding:0}
+.hero.home-simple .wrap{width:100%;max-width:1020px}
+.hero.home-simple .hero-in{max-width:none;padding:clamp(28px,4vw,50px) 0!important}
+.hero.home-simple h1{font-size:clamp(31px,6.1vw,68px)!important;line-height:1.03!important}
+.hero.home-simple p{max-width:640px;font-size:18px;line-height:1.55}
+.hero.home-simple .hero-actions{margin-top:20px;gap:10px}
+.hero.home-simple .hero-actions .btn:first-child{background:#a3ed56!important;border-color:#a3ed56!important}
+.hero.home-simple .hero-actions .btn:first-child:hover{background:#b6ff76!important}
+.hero-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px}
+.hero-links a{color:#d2dfcf;text-decoration:underline;text-decoration-color:#62715c;text-underline-offset:5px;padding:9px 0;font-weight:700;font-size:15px}
+.hero-links a:hover{color:#b6ff33}
+.home-simple .home-services{margin-top:20px}
+@media(max-width:530px){
+  .hero.home-simple h1{font-size:clamp(26px,8.1vw,40px)!important;letter-spacing:-1.2px}
+  .hero.home-simple .kicker{font-size:11px;letter-spacing:1.2px}
+  .hero.home-simple .hero-actions{display:grid!important;grid-template-columns:1fr}
+  .hero-links{justify-content:space-between;gap:8px}
+  .hero-links a{font-size:clamp(12px,3.45vw,15px)}
+  .home-simple .home-services{grid-template-columns:1fr 1fr;gap:9px}
+  .home-simple .home-services a{padding:15px 12px}
+  .home-simple .home-services strong{font-size:15px}
+  .home-simple .home-services span{font-size:12px}
+}
